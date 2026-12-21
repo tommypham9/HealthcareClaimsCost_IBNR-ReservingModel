@@ -13,6 +13,10 @@ This repository contains Tommy Pham’s personal actuarial project. It uses ridg
 - [`Predition_2010_model_2.xlsx`](./Predition_2010_model_2.xlsx) — Contains Model 2’s predicted 2010 reimbursement for each beneficiary.
 - [`Prediction_2010_model_3.xlsx`](./Prediction_2010_model_3.xlsx) — Contains Model 3’s predicted 2010 reimbursement for each beneficiary.
 - [`Models_Performance.py`](./Models_Performance.py) — Compares each model’s 2010 predictions with observed reimbursements for active beneficiaries and saves plots of the residuals.
+- [Merged_Beneficiary_Data.xlsx](https://github.com/tommypham9/HealthcareClaimsCost_IBNR-ReservingModel/releases/download/v1.0/Merged_Beneficiary_Data.xlsx)
+  — Contains the merged beneficiary data from 2008 through
+  2010, along with the additional variables constructed for
+  modeling and evaluating healthcare claims costs.
 
 Both Python scripts read `Merged_Beneficiary_Data.xlsx`, which is not included in this repository.
 
