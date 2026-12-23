@@ -2,7 +2,6 @@
 
 This repository contains Tommy Pham’s personal actuarial project. It uses ridge regression to predict Medicare reimbursements and the chain-ladder method to estimate unpaid medical claims.
 
-## Files uploaded on December 21, 2026
 
 ### Healthcare claims cost prediction
 
@@ -17,8 +16,7 @@ This repository contains Tommy Pham’s personal actuarial project. It uses ridg
   — Contains the merged beneficiary data from 2008 through
   2010, along with the additional variables constructed for
   modeling and evaluating healthcare claims costs.
-
-Both Python scripts read `Merged_Beneficiary_Data.xlsx`, which is not included in this repository.
+- ['Claims_Cost_INBR_Report.pdf'](./Claims_Cost_INBR_Report.pdf) — A report that captures my own journey making progress on this project. This report includes all the details and my understanding of the materials I used and produced. 
 
 ### IBNR reserving
 
